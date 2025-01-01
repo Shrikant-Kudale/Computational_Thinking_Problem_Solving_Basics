@@ -1,0 +1,162 @@
+{
+  "repository": "Computational-Thinking-Problem-Solving-Basics",
+  "total_days": 31,
+  "date_note": "Dates are curriculum slot labels, not authorship or commit dates.",
+  "schedule": {
+    "2025-01-01": {
+      "day": 1,
+      "folder": "Day-01",
+      "topic": "Four Pillars of Computational Thinking"
+    },
+    "2025-01-02": {
+      "day": 2,
+      "folder": "Day-02",
+      "topic": "Translating Real-World Problems into Flowcharts & Pseudocode"
+    },
+    "2025-01-03": {
+      "day": 3,
+      "folder": "Day-03",
+      "topic": "Number Systems, Base Conversions & Bitwise Basics"
+    },
+    "2025-01-04": {
+      "day": 4,
+      "folder": "Day-04",
+      "topic": "Dry-Run Tracing Tables & Loop Invariants"
+    },
+    "2025-01-05": {
+      "day": 5,
+      "folder": "Day-05",
+      "topic": "Conditional Logic, Guard Clauses & Truth Table Simplification"
+    },
+    "2025-01-06": {
+      "day": 6,
+      "folder": "Day-06",
+      "topic": "Iterative Patterns: Accumulators, Counters, Flags & Sentinels"
+    },
+    "2025-01-07": {
+      "day": 7,
+      "folder": "Day-07",
+      "topic": "Mathematical Problem Solving: GCD, LCM, Sieve of Eratosthenes"
+    },
+    "2025-01-08": {
+      "day": 8,
+      "folder": "Day-08",
+      "topic": "String Manipulation, Palindromes & Frequency Counting"
+    },
+    "2025-01-09": {
+      "day": 9,
+      "folder": "Day-09",
+      "topic": "1D Arrays & Prefix Sum Technique for Range Queries"
+    },
+    "2025-01-10": {
+      "day": 10,
+      "folder": "Day-10",
+      "topic": "Two-Pointer Technique: Pair Sum, Reversal & Partitioning"
+    },
+    "2025-01-11": {
+      "day": 11,
+      "folder": "Day-11",
+      "topic": "Sliding Window Basics: Fixed & Variable Window Subarray Sums"
+    },
+    "2025-01-12": {
+      "day": 12,
+      "folder": "Day-12",
+      "topic": "2D Matrices: Grid Traversal, Transpose & Spiral Walk"
+    },
+    "2025-01-13": {
+      "day": 13,
+      "folder": "Day-13",
+      "topic": "Linear Search & Binary Search Intuition"
+    },
+    "2025-01-14": {
+      "day": 14,
+      "folder": "Day-14",
+      "topic": "Elementary Sorting: Bubble, Selection & Insertion Sort"
+    },
+    "2025-01-15": {
+      "day": 15,
+      "folder": "Day-15",
+      "topic": "Divide & Conquer: Merge Sort & Quick Sort"
+    },
+    "2025-01-16": {
+      "day": 16,
+      "folder": "Day-16",
+      "topic": "Recursion Fundamentals: Base Cases, Call Stack & Tree Tracing"
+    },
+    "2025-01-17": {
+      "day": 17,
+      "folder": "Day-17",
+      "topic": "Backtracking Intuition: Generating Subsets & Permutations"
+    },
+    "2025-01-18": {
+      "day": 18,
+      "folder": "Day-18",
+      "topic": "Hashing, Dictionaries & Sets for O(1) Average Lookup"
+    },
+    "2025-01-19": {
+      "day": 19,
+      "folder": "Day-19",
+      "topic": "Stacks: LIFO, Balanced Parentheses & Postfix Evaluation"
+    },
+    "2025-01-20": {
+      "day": 20,
+      "folder": "Day-20",
+      "topic": "Queues & Deques: FIFO Task Scheduling"
+    },
+    "2025-01-21": {
+      "day": 21,
+      "folder": "Day-21",
+      "topic": "Linked Lists: Singly Linked Node Traversal & Insertion"
+    },
+    "2025-01-22": {
+      "day": 22,
+      "folder": "Day-22",
+      "topic": "Trees & Binary Search Trees: Traversals"
+    },
+    "2025-01-23": {
+      "day": 23,
+      "folder": "Day-23",
+      "topic": "Priority Queues & Heaps: Top-K Elements"
+    },
+    "2025-01-24": {
+      "day": 24,
+      "folder": "Day-24",
+      "topic": "Graph Representation: Adjacency Lists, Matrices, BFS & DFS"
+    },
+    "2025-01-25": {
+      "day": 25,
+      "folder": "Day-25",
+      "topic": "Greedy Thinking: Coin Change & Activity Selection"
+    },
+    "2025-01-26": {
+      "day": 26,
+      "folder": "Day-26",
+      "topic": "Memoization & Tabulation: Intro to Dynamic Programming"
+    },
+    "2025-01-27": {
+      "day": 27,
+      "folder": "Day-27",
+      "topic": "Modular Code Design, Functions & Edge-Case Testing"
+    },
+    "2025-01-28": {
+      "day": 28,
+      "folder": "Day-28",
+      "topic": "Intro to Big-O Time & Space Complexity Estimation"
+    },
+    "2025-01-29": {
+      "day": 29,
+      "folder": "Day-29",
+      "topic": "Mini-Project 1: Student Gradebook & GPA Analyzer CLI"
+    },
+    "2025-01-30": {
+      "day": 30,
+      "folder": "Day-30",
+      "topic": "Mini-Project 2: Campus Library Book Search & Checkout Simulator"
+    },
+    "2025-01-31": {
+      "day": 31,
+      "folder": "Day-31",
+      "topic": "Capstone: Maze Pathfinding & Expense Splitter Suite"
+    }
+  }
+}
