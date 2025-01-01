@@ -1,0 +1,12 @@
+{
+  "day": 1,
+  "date": "2025-01-01",
+  "topic": "Four Pillars of Computational Thinking",
+  "commit_messages": [
+    "docs(day-01): add notes on canteen billing",
+    "feat(day-01): add canteen billing solution",
+    "chore(day-01): add lesson metadata for canteen billing",
+    "docs(day-01): clarify canteen billing walkthrough",
+    "refactor(day-01): improve canteen billing readability"
+  ]
+}
