@@ -1,0 +1,12 @@
+{
+  "day": 2,
+  "date": "2025-01-02",
+  "topic": "Translating Real-World Problems into Flowcharts & Pseudocode",
+  "commit_messages": [
+    "docs(day-02): add notes on ATM withdrawal",
+    "feat(day-02): add ATM withdrawal solution",
+    "chore(day-02): add lesson metadata for ATM withdrawal",
+    "docs(day-02): clarify ATM withdrawal walkthrough",
+    "refactor(day-02): improve ATM withdrawal readability"
+  ]
+}
