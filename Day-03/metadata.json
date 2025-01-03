@@ -1,0 +1,12 @@
+{
+  "day": 3,
+  "date": "2025-01-03",
+  "topic": "Number Systems, Base Conversions & Bitwise Basics",
+  "commit_messages": [
+    "docs(day-03): add notes on base conversion",
+    "feat(day-03): add base conversion solution",
+    "chore(day-03): add lesson metadata for base conversion",
+    "docs(day-03): clarify base conversion walkthrough",
+    "refactor(day-03): improve base conversion readability"
+  ]
+}
