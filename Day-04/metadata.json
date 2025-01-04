@@ -1,0 +1,12 @@
+{
+  "day": 4,
+  "date": "2025-01-04",
+  "topic": "Dry-Run Tracing Tables & Loop Invariants",
+  "commit_messages": [
+    "docs(day-04): add notes on trace table",
+    "feat(day-04): add trace table solution",
+    "chore(day-04): add lesson metadata for trace table",
+    "docs(day-04): clarify trace table walkthrough",
+    "refactor(day-04): improve trace table readability"
+  ]
+}
