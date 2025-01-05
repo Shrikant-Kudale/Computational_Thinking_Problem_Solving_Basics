@@ -1,0 +1,12 @@
+{
+  "day": 5,
+  "date": "2025-01-05",
+  "topic": "Conditional Logic, Guard Clauses & Truth Table Simplification",
+  "commit_messages": [
+    "docs(day-05): add notes on exam status",
+    "feat(day-05): add exam status solution",
+    "chore(day-05): add lesson metadata for exam status",
+    "docs(day-05): clarify exam status walkthrough",
+    "refactor(day-05): improve exam status readability"
+  ]
+}
