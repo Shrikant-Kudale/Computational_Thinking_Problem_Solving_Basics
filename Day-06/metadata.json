@@ -1,0 +1,12 @@
+{
+  "day": 6,
+  "date": "2025-01-06",
+  "topic": "Iterative Patterns: Accumulators, Counters, Flags & Sentinels",
+  "commit_messages": [
+    "docs(day-06): add notes on marks summary",
+    "feat(day-06): add marks summary solution",
+    "chore(day-06): add lesson metadata for marks summary",
+    "docs(day-06): clarify marks summary walkthrough",
+    "refactor(day-06): improve marks summary readability"
+  ]
+}
