@@ -1,0 +1,12 @@
+{
+  "day": 7,
+  "date": "2025-01-07",
+  "topic": "Mathematical Problem Solving: GCD, LCM, Sieve of Eratosthenes",
+  "commit_messages": [
+    "docs(day-07): add notes on GCD and sieve",
+    "feat(day-07): add GCD and sieve solution",
+    "chore(day-07): add lesson metadata for GCD and sieve",
+    "docs(day-07): clarify GCD and sieve walkthrough",
+    "refactor(day-07): improve GCD and sieve readability"
+  ]
+}
