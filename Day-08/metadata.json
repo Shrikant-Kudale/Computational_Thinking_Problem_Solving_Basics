@@ -1,0 +1,12 @@
+{
+  "day": 8,
+  "date": "2025-01-08",
+  "topic": "String Manipulation, Palindromes & Frequency Counting",
+  "commit_messages": [
+    "docs(day-08): add notes on palindrome and anagram",
+    "feat(day-08): add palindrome and anagram solution",
+    "chore(day-08): add lesson metadata for palindrome and anagram",
+    "docs(day-08): clarify palindrome and anagram walkthrough",
+    "refactor(day-08): improve palindrome and anagram readability"
+  ]
+}
