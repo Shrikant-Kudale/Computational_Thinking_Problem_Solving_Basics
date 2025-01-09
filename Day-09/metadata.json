@@ -1,0 +1,12 @@
+{
+  "day": 9,
+  "date": "2025-01-09",
+  "topic": "1D Arrays & Prefix Sum Technique for Range Queries",
+  "commit_messages": [
+    "docs(day-09): add notes on prefix sum",
+    "feat(day-09): add prefix sum solution",
+    "chore(day-09): add lesson metadata for prefix sum",
+    "docs(day-09): clarify prefix sum walkthrough",
+    "refactor(day-09): improve prefix sum readability"
+  ]
+}
