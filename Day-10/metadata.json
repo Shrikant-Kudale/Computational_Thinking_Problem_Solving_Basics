@@ -1,0 +1,12 @@
+{
+  "day": 10,
+  "date": "2025-01-10",
+  "topic": "Two-Pointer Technique: Pair Sum, Reversal & Partitioning",
+  "commit_messages": [
+    "docs(day-10): add notes on two-pointer",
+    "feat(day-10): add two-pointer solution",
+    "chore(day-10): add lesson metadata for two-pointer",
+    "docs(day-10): clarify two-pointer walkthrough",
+    "refactor(day-10): improve two-pointer readability"
+  ]
+}
