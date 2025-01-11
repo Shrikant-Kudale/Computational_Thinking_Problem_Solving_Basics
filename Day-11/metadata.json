@@ -1,0 +1,12 @@
+{
+  "day": 11,
+  "date": "2025-01-11",
+  "topic": "Sliding Window Basics: Fixed & Variable Window Subarray Sums",
+  "commit_messages": [
+    "docs(day-11): add notes on sliding window",
+    "feat(day-11): add sliding window solution",
+    "chore(day-11): add lesson metadata for sliding window",
+    "docs(day-11): clarify sliding window walkthrough",
+    "refactor(day-11): improve sliding window readability"
+  ]
+}
