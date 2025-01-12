@@ -1,0 +1,12 @@
+{
+  "day": 12,
+  "date": "2025-01-12",
+  "topic": "2D Matrices: Grid Traversal, Transpose & Spiral Walk",
+  "commit_messages": [
+    "docs(day-12): add notes on matrix traversal",
+    "feat(day-12): add matrix traversal solution",
+    "chore(day-12): add lesson metadata for matrix traversal",
+    "docs(day-12): clarify matrix traversal walkthrough",
+    "refactor(day-12): improve matrix traversal readability"
+  ]
+}
