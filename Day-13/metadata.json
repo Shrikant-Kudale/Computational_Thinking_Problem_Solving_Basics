@@ -1,0 +1,12 @@
+{
+  "day": 13,
+  "date": "2025-01-13",
+  "topic": "Linear Search & Binary Search Intuition",
+  "commit_messages": [
+    "docs(day-13): add notes on search",
+    "feat(day-13): add search solution",
+    "chore(day-13): add lesson metadata for search",
+    "docs(day-13): clarify search walkthrough",
+    "refactor(day-13): improve search readability"
+  ]
+}
