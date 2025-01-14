@@ -1,0 +1,12 @@
+{
+  "day": 14,
+  "date": "2025-01-14",
+  "topic": "Elementary Sorting: Bubble, Selection & Insertion Sort",
+  "commit_messages": [
+    "docs(day-14): add notes on elementary sorting",
+    "feat(day-14): add elementary sorting solution",
+    "chore(day-14): add lesson metadata for elementary sorting",
+    "docs(day-14): clarify elementary sorting walkthrough",
+    "refactor(day-14): improve elementary sorting readability"
+  ]
+}
