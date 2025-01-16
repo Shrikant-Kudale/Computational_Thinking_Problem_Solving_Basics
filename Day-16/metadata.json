@@ -1,0 +1,12 @@
+{
+  "day": 16,
+  "date": "2025-01-16",
+  "topic": "Recursion Fundamentals: Base Cases, Call Stack & Tree Tracing",
+  "commit_messages": [
+    "docs(day-16): add notes on recursion",
+    "feat(day-16): add recursion solution",
+    "chore(day-16): add lesson metadata for recursion",
+    "docs(day-16): clarify recursion walkthrough",
+    "refactor(day-16): improve recursion readability"
+  ]
+}
