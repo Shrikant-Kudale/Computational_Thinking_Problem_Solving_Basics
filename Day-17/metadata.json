@@ -1,0 +1,12 @@
+{
+  "day": 17,
+  "date": "2025-01-17",
+  "topic": "Backtracking Intuition: Generating Subsets & Permutations",
+  "commit_messages": [
+    "docs(day-17): add notes on backtracking",
+    "feat(day-17): add backtracking solution",
+    "chore(day-17): add lesson metadata for backtracking",
+    "docs(day-17): clarify backtracking walkthrough",
+    "refactor(day-17): improve backtracking readability"
+  ]
+}
