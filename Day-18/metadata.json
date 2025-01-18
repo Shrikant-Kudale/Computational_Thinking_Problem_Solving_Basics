@@ -1,0 +1,12 @@
+{
+  "day": 18,
+  "date": "2025-01-18",
+  "topic": "Hashing, Dictionaries & Sets for O(1) Average Lookup",
+  "commit_messages": [
+    "docs(day-18): add notes on hashing",
+    "feat(day-18): add hashing solution",
+    "chore(day-18): add lesson metadata for hashing",
+    "docs(day-18): clarify hashing walkthrough",
+    "refactor(day-18): improve hashing readability"
+  ]
+}
