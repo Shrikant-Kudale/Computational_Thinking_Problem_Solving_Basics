@@ -1,0 +1,12 @@
+{
+  "day": 19,
+  "date": "2025-01-19",
+  "topic": "Stacks: LIFO, Balanced Parentheses & Postfix Evaluation",
+  "commit_messages": [
+    "docs(day-19): add notes on stack",
+    "feat(day-19): add stack solution",
+    "chore(day-19): add lesson metadata for stack",
+    "docs(day-19): clarify stack walkthrough",
+    "refactor(day-19): improve stack readability"
+  ]
+}
