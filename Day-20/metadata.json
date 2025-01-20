@@ -1,0 +1,12 @@
+{
+  "day": 20,
+  "date": "2025-01-20",
+  "topic": "Queues & Deques: FIFO Task Scheduling",
+  "commit_messages": [
+    "docs(day-20): add notes on round-robin queue",
+    "feat(day-20): add round-robin queue solution",
+    "chore(day-20): add lesson metadata for round-robin queue",
+    "docs(day-20): clarify round-robin queue walkthrough",
+    "refactor(day-20): improve round-robin queue readability"
+  ]
+}
