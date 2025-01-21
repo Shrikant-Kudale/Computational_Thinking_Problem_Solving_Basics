@@ -1,0 +1,12 @@
+{
+  "day": 21,
+  "date": "2025-01-21",
+  "topic": "Linked Lists: Singly Linked Node Traversal & Insertion",
+  "commit_messages": [
+    "docs(day-21): add notes on linked list",
+    "feat(day-21): add linked list solution",
+    "chore(day-21): add lesson metadata for linked list",
+    "docs(day-21): clarify linked list walkthrough",
+    "refactor(day-21): improve linked list readability"
+  ]
+}
