@@ -1,0 +1,12 @@
+{
+  "day": 22,
+  "date": "2025-01-22",
+  "topic": "Trees & Binary Search Trees: Traversals",
+  "commit_messages": [
+    "docs(day-22): add notes on binary search tree",
+    "feat(day-22): add binary search tree solution",
+    "chore(day-22): add lesson metadata for binary search tree",
+    "docs(day-22): clarify binary search tree walkthrough",
+    "refactor(day-22): improve binary search tree readability"
+  ]
+}
