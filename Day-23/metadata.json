@@ -1,0 +1,12 @@
+{
+  "day": 23,
+  "date": "2025-01-23",
+  "topic": "Priority Queues & Heaps: Top-K Elements",
+  "commit_messages": [
+    "docs(day-23): add notes on heap",
+    "feat(day-23): add heap solution",
+    "chore(day-23): add lesson metadata for heap",
+    "docs(day-23): clarify heap walkthrough",
+    "refactor(day-23): improve heap readability"
+  ]
+}
