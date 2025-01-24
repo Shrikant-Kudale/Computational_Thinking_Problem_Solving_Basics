@@ -1,0 +1,12 @@
+{
+  "day": 24,
+  "date": "2025-01-24",
+  "topic": "Graph Representation: Adjacency Lists, Matrices, BFS & DFS",
+  "commit_messages": [
+    "docs(day-24): add notes on graph traversal",
+    "feat(day-24): add graph traversal solution",
+    "chore(day-24): add lesson metadata for graph traversal",
+    "docs(day-24): clarify graph traversal walkthrough",
+    "refactor(day-24): improve graph traversal readability"
+  ]
+}
