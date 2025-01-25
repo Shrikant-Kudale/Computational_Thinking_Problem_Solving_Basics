@@ -1,0 +1,12 @@
+{
+  "day": 25,
+  "date": "2025-01-25",
+  "topic": "Greedy Thinking: Coin Change & Activity Selection",
+  "commit_messages": [
+    "docs(day-25): add notes on greedy",
+    "feat(day-25): add greedy solution",
+    "chore(day-25): add lesson metadata for greedy",
+    "docs(day-25): clarify greedy walkthrough",
+    "refactor(day-25): improve greedy readability"
+  ]
+}
