@@ -1,0 +1,12 @@
+{
+  "day": 26,
+  "date": "2025-01-26",
+  "topic": "Memoization & Tabulation: Intro to Dynamic Programming",
+  "commit_messages": [
+    "docs(day-26): add notes on dynamic programming",
+    "feat(day-26): add dynamic programming solution",
+    "chore(day-26): add lesson metadata for dynamic programming",
+    "docs(day-26): clarify dynamic programming walkthrough",
+    "refactor(day-26): improve dynamic programming readability"
+  ]
+}
