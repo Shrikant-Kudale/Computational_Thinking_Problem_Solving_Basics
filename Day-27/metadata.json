@@ -1,0 +1,12 @@
+{
+  "day": 27,
+  "date": "2025-01-27",
+  "topic": "Modular Code Design, Functions & Edge-Case Testing",
+  "commit_messages": [
+    "docs(day-27): add notes on unittest",
+    "feat(day-27): add unittest solution",
+    "chore(day-27): add lesson metadata for unittest",
+    "docs(day-27): clarify unittest walkthrough",
+    "refactor(day-27): improve unittest readability"
+  ]
+}
