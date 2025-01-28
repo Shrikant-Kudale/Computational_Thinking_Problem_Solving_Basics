@@ -1,0 +1,12 @@
+{
+  "day": 28,
+  "date": "2025-01-28",
+  "topic": "Intro to Big-O Time & Space Complexity Estimation",
+  "commit_messages": [
+    "docs(day-28): add notes on step counting",
+    "feat(day-28): add step counting solution",
+    "chore(day-28): add lesson metadata for step counting",
+    "docs(day-28): clarify step counting walkthrough",
+    "refactor(day-28): improve step counting readability"
+  ]
+}
