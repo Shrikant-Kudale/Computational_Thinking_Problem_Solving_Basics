@@ -1,0 +1,12 @@
+{
+  "day": 29,
+  "date": "2025-01-29",
+  "topic": "Mini-Project 1: Student Gradebook & GPA Analyzer CLI",
+  "commit_messages": [
+    "docs(day-29): add notes on gradebook",
+    "feat(day-29): add gradebook solution",
+    "chore(day-29): add lesson metadata for gradebook",
+    "docs(day-29): clarify gradebook walkthrough",
+    "refactor(day-29): improve gradebook readability"
+  ]
+}
