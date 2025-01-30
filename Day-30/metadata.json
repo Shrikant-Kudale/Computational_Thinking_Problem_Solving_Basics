@@ -1,0 +1,12 @@
+{
+  "day": 30,
+  "date": "2025-01-30",
+  "topic": "Mini-Project 2: Campus Library Book Search & Checkout Simulator",
+  "commit_messages": [
+    "docs(day-30): add notes on library simulator",
+    "feat(day-30): add library simulator solution",
+    "chore(day-30): add lesson metadata for library simulator",
+    "docs(day-30): clarify library simulator walkthrough",
+    "refactor(day-30): improve library simulator readability"
+  ]
+}
