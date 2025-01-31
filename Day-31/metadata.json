@@ -1,0 +1,12 @@
+{
+  "day": 31,
+  "date": "2025-01-31",
+  "topic": "Capstone: Maze Pathfinding & Expense Splitter Suite",
+  "commit_messages": [
+    "docs(day-31): add notes on capstone",
+    "feat(day-31): add capstone solution",
+    "chore(day-31): add lesson metadata for capstone",
+    "docs(day-31): clarify capstone walkthrough",
+    "refactor(day-31): improve capstone readability"
+  ]
+}
