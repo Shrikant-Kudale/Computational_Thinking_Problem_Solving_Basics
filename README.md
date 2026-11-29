@@ -6,7 +6,6 @@ A 31-lesson path for first- and second-year B.Tech students, from decomposition 
 Each `Day-XX/` folder contains:
 - `README.md`: concept notes, logic, formulas and library examples
 - `solution.py`: commented script with sample output in comments
-- `metadata.json`: topic, curriculum date and suggested commit messages
 
 ## Curriculum
 | Day | Topic |
@@ -42,25 +41,3 @@ Each `Day-XX/` folder contains:
 | 29 | [Mini-Project 1: Student Gradebook & GPA Analyzer CLI](Day-29/README.md) |
 | 30 | [Mini-Project 2: Campus Library Book Search & Checkout Simulator](Day-30/README.md) |
 | 31 | [Capstone: Maze Pathfinding & Expense Splitter Suite](Day-31/README.md) |
-
-## Usage
-Requires Python 3.9 or newer. No third-party packages.
-
-```bash
-python Day-01/solution.py
-python Day-29/solution.py --menu
-```
-
-The sample outputs in comments were worked out by hand. The code has not been executed or tested, so run each script and compare.
-
-## Publishing to GitHub
-```bash
-python commit_pipeline.py
-```
-The script commits the files with the current date and time, then asks before pushing.
-
-## A Note on Dates
-The January 2025 dates in the metadata files are curriculum slot labels. They do not record when the material was written or committed.
-
-## Study Tip
-Read the notes, predict each output on paper, run the script, then try the practice question.
